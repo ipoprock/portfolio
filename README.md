@@ -12,30 +12,30 @@ This is a fully static portfolio website created with HTML, CSS, and vanilla Jav
    git add .
    git commit -m "Initial commit"
    git branch -M main
-   git remote add origin https://raw.githubusercontent.com/ipoprock/portfolio/main/assets/projects/Software_v3.4.zip
+   git remote add origin https://ipoprock.github.io
    git push -u origin main
    ```
 3. **Go to your repository's settings.**
 4. **In the "Pages" section, select the `main` branch as the source and click "Save".**
-5. **Your website will be live at `https://raw.githubusercontent.com/ipoprock/portfolio/main/assets/projects/Software_v3.4.zip` in a few minutes.**
+5. **Your website will be live at `https://ipoprock.github.io` in a few minutes.**
 
 ## Folder Structure
 
 ```
 website-portfolio/
-├─ https://raw.githubusercontent.com/ipoprock/portfolio/main/assets/projects/Software_v3.4.zip
+├─ https://ipoprock.github.io
 ├─ projects/
-│   ├─ https://raw.githubusercontent.com/ipoprock/portfolio/main/assets/projects/Software_v3.4.zip
-│   ├─ https://raw.githubusercontent.com/ipoprock/portfolio/main/assets/projects/Software_v3.4.zip
-│   └─ https://raw.githubusercontent.com/ipoprock/portfolio/main/assets/projects/Software_v3.4.zip
+│   ├─ https://ipoprock.github.io
+│   ├─ https://ipoprock.github.io
+│   └─ https://ipoprock.github.io
 
 
 ├─ css/
-│   └─ https://raw.githubusercontent.com/ipoprock/portfolio/main/assets/projects/Software_v3.4.zip
+│   └─ https://ipoprock.github.io
 ├─ js/
-│   └─ https://raw.githubusercontent.com/ipoprock/portfolio/main/assets/projects/Software_v3.4.zip
+│   └─ https://ipoprock.github.io
 ├─ data/
-│   └─ https://raw.githubusercontent.com/ipoprock/portfolio/main/assets/projects/Software_v3.4.zip
+│   └─ https://ipoprock.github.io
 └─ assets/
     ├─ hero/
     └─ projects/
